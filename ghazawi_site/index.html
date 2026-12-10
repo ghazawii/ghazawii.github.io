@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="غزّاوي: سكيل لـClaude تعمل كاروسيل هوية كامل من الشعار والألوان وسطر واحد، في دقايق.">
+<meta property="og:title" content="غزّاوي — من شعار لكاروسيل في دقايق">
+<meta property="og:description" content="كاروسيل هوية كامل 18–20 سلايد بموكابات حقيقية واسمك على كل صورة. 13$ أو 500 جنيه.">
+<meta property="og:image" content="img/og.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<title>غزاوي — من شعار لكاروسيل</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet, gallery-grade, confident — a studio that lets the work talk.
+   IDEA: a dark universe of slides that the Skill brings into order (after Cosmos.so).
+   PICTURE: the Ghazawi identity — logo drawn, colours poured, brief written, then 20 slides falling from chaos into a grid.
+   COLOUR and TYPE: warm black, bone text; Ghazawi's dark red, red, olive and beige live only inside the work. IBM Plex Sans Arabic, thin to medium.
+   LAYOUT: centred hero with floating slides, sticky story stage, sideways gallery, offer, questions. */
+:root{color-scheme:dark;--bg:#1c1716;--ink:#EAE2CC;--mute:#c2b49c;--line:rgba(234,226,204,.16);--card:#2a2220;
+--dred:#630E13;--red:#BB2328;--green:#5B6435;--beige:#EAE2CC}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 'IBM Plex Sans Arabic',system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-weight:700;line-height:1.12;text-wrap:balance;margin:0;letter-spacing:-.01em}
+a{color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;font-weight:500;font-size:15px;text-decoration:none;transition:transform .25s,background .25s,color .25s;cursor:pointer}
+.btn:hover{transform:translateY(-1px)}
+.solid{background:var(--beige);color:var(--dred)}.solid:hover{background:#fff6e3}
+.ghost{border:1px solid var(--line);color:var(--ink)}.ghost:hover{border-color:var(--ink)}
+:focus-visible{outline:2px solid var(--beige);outline-offset:3px}
+/* nav pill */
+.nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:30;display:flex;align-items:center;gap:6px;padding:6px;border-radius:999px;background:rgba(60,9,12,.72);backdrop-filter:blur(14px);border:1px solid var(--line);font-size:14px;white-space:nowrap}
+.nav a{padding:8px 14px;border-radius:999px;text-decoration:none;color:var(--mute)}
+.nav a:hover{color:var(--ink)}
+.nav .solid{color:var(--dred);min-height:36px;padding:0 16px}
+.nav svg{width:26px;margin:0 8px 0 4px;color:var(--ink)}
+/* hero */
+.hero{background:radial-gradient(circle at 50% 35%,#8a1a20,#630E13 55%,#3e080c);position:relative;height:100vh;min-height:620px;overflow:hidden;perspective:1100px;display:grid;place-items:center}
+.space{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.fl{position:absolute;left:50%;top:50%;width:clamp(84px,10vw,150px);transform-style:preserve-3d}
+.fl .ms{animation:drift var(--d) ease-in-out infinite alternate;box-shadow:0 30px 50px -20px #000}
+@keyframes drift{to{transform:translate3d(var(--dx),var(--dy),0) rotate(var(--dr))}}
+.center{position:relative;z-index:2;text-align:center;padding:0 20px;max-width:900px}
+.center .logo{width:clamp(110px,13vw,170px);color:var(--ink);margin:0 auto 26px;display:block}
+.center h1{font-size:clamp(40px,6.4vw,92px)}
+.center p{color:#f1e6cf;opacity:.85;margin:18px auto 30px;max-width:34em}
+.center .acts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.veil{position:absolute;inset:0;background:radial-gradient(closest-side,rgba(99,14,19,.95),rgba(99,14,19,.62) 62%,transparent);pointer-events:none;z-index:1}
+.cue{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);z-index:2;font-size:13px;color:var(--mute)}
+/* story */
+.story{height:640vh;position:relative}
+.stage{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;place-items:center}
+.cap{position:absolute;top:13vh;left:0;right:0;text-align:center;z-index:5;padding:0 20px;pointer-events:none}
+.cap .step{font-size:13px;color:var(--mute);display:block;margin-bottom:8px}
+.cap h2{font-size:clamp(30px,4.4vw,60px)}
+.ad{background:#1c1716;text-align:center}.ad video{width:min(360px,82vw);aspect-ratio:9/16;border-radius:22px;box-shadow:0 40px 90px rgba(0,0,0,.55);background:#000;display:block;margin:0 auto}
+#gallery{background:var(--beige);color:var(--dred)}#gallery .sh p,#gallery .small,#gallery figcaption{color:#7a3a33}#gallery .gnav button{color:var(--dred);border-color:rgba(99,14,19,.3)}
+.why{background:var(--green)}.why .rows,.why .row{border-color:rgba(234,226,204,.25)}.why .row p{color:#efe6cf}
+#buy{background:var(--dred)}#buy .box{background:rgba(0,0,0,.18);border-color:rgba(234,226,204,.22)}#buy .box li{border-color:rgba(234,226,204,.18)}
+.end{background:radial-gradient(circle at 50% 40%,#8a1a20,#630E13 60%,#3e080c)}
+footer{background:#3e080c}
+.cap p{color:var(--mute);margin:10px auto 0;max-width:36em;font-size:16px}
+.cap>div{position:absolute;inset:0 20px auto;opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}
+.cap>div.on{opacity:1;transform:none}
+.dots{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);display:flex;gap:8px;z-index:5}
+.dots i{width:28px;height:2px;background:var(--line);transition:background .3s}.dots i.on{background:var(--ink)}
+.drawlogo{position:absolute;top:56%;left:50%;width:min(34vw,320px);transform:translate(-50%,-50%);color:var(--beige);overflow:visible}
+.drawlogo path,.drawlogo rect{fill:currentColor;fill-opacity:0;stroke:currentColor;stroke-width:.6}
+.guides{position:absolute;inset:0;pointer-events:none}
+.swatch{position:absolute;top:56%;left:50%;height:min(46vh,400px);transform:translate(-50%,-50%);display:flex;width:min(88vw,920px);gap:6px}
+.swatch div{flex:1;border-radius:6px;transform-origin:bottom;display:flex;flex-direction:column;justify-content:flex-end;padding:14px;font-size:12px;line-height:1.6;direction:ltr;text-align:left}
+.swatch b{font-weight:500;font-size:15px}
+.brief{position:absolute;top:58%;left:50%;transform:translate(-50%,-50%);width:min(86vw,820px);text-align:center;font-size:clamp(24px,3.2vw,44px);font-weight:500;line-height:1.5}
+.brief .car{display:inline-block;width:2px;height:1em;background:var(--beige);vertical-align:-.12em;margin-inline-start:4px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.deck{position:absolute;inset:0;perspective:1200px}
+.deck .ms{position:absolute;left:50%;top:50%;transform-origin:center;will-change:transform}
+.ms{aspect-ratio:3/4;border-radius:5px;overflow:hidden;background:var(--card)}
+.ms svg,.ms img{display:block;width:100%;height:100%;object-fit:cover}
+/* sections */
+.band{padding:clamp(80px,11vw,160px) max(5vw,18px)}
+.wrap{max-width:1240px;margin:0 auto}
+.sh{text-align:center;margin-bottom:56px}
+.sh h2{font-size:clamp(34px,4.8vw,64px)}
+.sh p{color:var(--mute);margin:14px auto 0;max-width:38em}
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(5vw,18px) 18px;scrollbar-width:none}
+.gal::-webkit-scrollbar{display:none}
+.gal figure{margin:0;flex:0 0 clamp(220px,25vw,320px);scroll-snap-align:center}
+.gal figcaption{margin-top:12px;font-size:14px;color:var(--mute);display:flex;justify-content:space-between}
+.gnav{display:flex;gap:8px;justify-content:center;margin-top:28px}
+.gnav button{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--ink);font:inherit;font-size:18px;cursor:pointer}
+.gnav button:hover{border-color:var(--ink)}
+.small{font-size:13px;color:var(--mute);text-align:center;margin-top:18px}
+.rows{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px;padding:30px 0;border-bottom:1px solid var(--line)}
+.row h3{font-size:24px;font-weight:700}
+.row p{margin:0;color:var(--mute)}
+.offer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.box{border:1px solid var(--line);border-radius:20px;padding:clamp(26px,4vw,44px);background:var(--card)}
+.box ul{margin:18px 0 0;padding:0;list-style:none;display:grid;gap:0}
+.box li{padding:14px 0;border-top:1px solid var(--line)}
+.box li:first-child{border-top:0}
+.price{display:flex;flex-direction:column;gap:14px;justify-content:space-between}
+.price .n{font-size:clamp(72px,9vw,128px);font-weight:700;line-height:1}
+.price .btn{width:100%;min-height:54px;font-size:16px}
+.price small{color:var(--mute)}
+.faq{max-width:860px;margin:0 auto}
+.faq details{border-top:1px solid var(--line);padding:22px 0}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;font-size:20px;font-weight:600}
+.faq summary::after{content:"+";color:var(--mute);transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{margin:12px 0 0;color:var(--mute)}
+.end{text-align:center}
+.end .logo{width:120px;margin:0 auto 28px;display:block;color:var(--ink)}
+.end h2{font-size:clamp(36px,5.4vw,76px)}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:26px max(5vw,18px);border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+@media(max-width:760px){
+ .nav a:not(.solid){display:none}
+ .row{grid-template-columns:1fr;gap:6px}.offer{grid-template-columns:1fr}
+ .veil{background:rgba(99,14,19,.66)}.cap{top:11vh}.drawlogo{width:58vw}.swatch{height:40vh}.swatch div{padding:8px;font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fl .ms,.brief .car{animation:none}.cap>div{transition:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="gm" viewBox="0 0 238 166"><g id="gmp">
+  <path d="M233.34,94.01c.94-1.130,1.47-3.540,1.840-4.820.79-2.720,1.430-5.540,1.910-8.330.37-2.170.82-4.410.78-6.610,0-.56.1-2.080-.77-1.310-5.050,4.490-12.320,6.220-18.860,4.480-3.640-.97-6.960-2.870-9.990-5.070-2.670-1.940-5.620-4.150-6.760-7.380-.36-1.030-.57-2.090-.69-3.160.92-.81,1.980-1.430,3.190-1.780,6.690-1.930,12.150,4.400,15.750,9.080.31.4,1.590-2.990,1.610-3.030.85-2.430,1.470-5.020,1.990-7.540.53-2.560,1.030-5.140,1.250-7.750.08-1,.4-2.530-.25-3.370-3.480-4.520-8.610-10.560-15.050-9.250-8.690,1.760-10.760,14.070-12.190,21.030-1.160,5.660-1.880,11.350-1.770,17.130.05,2.840,0,5.900.78,8.680-.91.03-1.830.06-2.740.06-7.760.06-15.090-1.290-21.890-5.140-6.350-3.590-11.800-8.510-17.160-13.390-.38-.35-1.500,2.730-1.600,3,0,0,0,.01,0,.02-.69,1.740-1.170,3.700-1.590,5.460-.67,2.770-1.280,5.560-1.650,8.390-.17,1.320-.93,3.970-.28,5.150,2.040,3.710,3.470,7.690,4.240,11.860.36,1.980.58,3.980.61,5.990,0,.17,0,.37,0,.58-.79,1.850-1.680,3.650-2.700,5.390-2.150,3.650-4.680,7.070-7.500,10.240-10.660,11.950-26.390,20.620-42.800,17.970-5.240-.84-10.240-2.790-14.540-5.780,6.130-3.050,11.330-8.090,14.990-13.980,4.350-7,6.810-15.040,8.700-23.010,2.290-9.630,3.680-19.420,3.990-29.320.16-5.300.65-13-4.480-16.320-4.990-3.230-11.390.35-15.360,3.650-1.760,1.470-2.490,3.100-3.230,5.290-1.730,5.120-2.910,10.640-3.330,16.030-.29,3.710.74,6.840,2.860,9.880,3.680,5.290,9.960,8.400,16.390,8.110.6-.03,1.240-1.870,1.490-2.650-.01.12-.02.23-.03.35-.01.1-.02.18-.02.25,0,0,0,0,0,0-.11.31-.2.57-.2.56-5.900,15.700-22.700,26.700-39.370,20.940-4.650-1.610-8.690-4.400-11.830-7.980,4.390-3.370,8.190-7.460,11-11.980,2.580-4.140,4.010-8.860,5.170-13.570,1.370-5.590,3.140-12.280,2.190-18.110-1.150-7.080-8.210-7.350-13.860-8.380-3.350-.62-6.300-2.050-8.590-4.620-.2-.23-.38-.45-.56-.68,2.840-1.460,6-1.970,9.150-1.440,2.200.37,6.310-21.410,4.610-21.700-5.390-.91-10.880,1.370-14.370,5.540-2.270,2.710-3.460,6.180-4.440,9.520-1.770,6.020-3.340,12.640-3.260,18.950.07,5.330,2.320,10.630,6.780,13.750,4.640,3.250,10.550,1.930,15.410,4.440.48.25.9.51,1.260.8-3.710,4.160-8.130,7.660-13.060,10.280-11.470,6.100-25.200,7.330-36.290-.22-5.480-3.730-9.720-9.090-11.690-15.460-.49-1.580-.78-3.270-.97-4.920.2-.32.4-.65.62-.97.91-1.340,1.400-3.320,1.840-4.820.79-2.720,1.430-5.540,1.910-8.330.37-2.170.82-4.410.78-6.610,0-.32-.04-2.380-.77-1.310-5.720,8.390-7.950,19.200-9.310,29.090-1.030,7.490-1.070,15.280,2.170,22.270,5.530,11.950,18.370,19.350,31.480,17.940,3.760-.4,7.510-1.370,11.120-2.810,0,.45.04.88.13,1.300,2.740,12.680,13.420,22.430,26.490,23.240,1.470.09,2.920.06,4.350-.08-.09.39-.17.78-.25,1.160-.53,2.560-1.030,5.140-1.250,7.750-.08.99-.4,2.530.25,3.370,11.370,14.710,32.290,15.570,47.770,7.350,8.250-4.380,15.420-10.840,20.980-18.310,7.190-9.650,11.060-21.070,13.390-32.770.67-3.360,1.240-6.760,1.600-10.160,2.550,2.010,5.210,3.890,8.040,5.490,7.110,4.010,14.750,5.280,22.840,5.130,8.160-.15,16.300-1.260,24.210-3.260,6.880-1.740,14.670-3.780,19.400-9.460Z"/>
+  <path d="M127.33,70.12c1.160,8.400,1.560,16.900,1.110,25.370-.09,1.700-.26,3.690-.44,5.520-.05.46-.1.93-.15,1.390-.02.14-.04.35-.08.63-.13.93-.26,1.860-.39,2.790-.08.46-.16.91-.24,1.370-.04.2-.07.37-.09.5-.06.27-.11.54-.17.82-.05.23-.1.46-.15.7-.03.14-.08.34-.15.61-.1.41-.21.82-.31,1.230-.03.1-.06.22-.1.36-1.320,4.760-2.770,9.960-2.690,14.940.01.73-.14,1.870.77,1.310,1-.62,1.600-3.950,1.840-4.820,8.960-32.410,11.140-66.650.47-98.920-2.690-8.150-6.150-16.020-10.280-23.550-.51-.94-.93.22-1.240.88-.91,1.950-1.480,4.290-1.980,6.360-.67,2.770-1.280,5.560-1.650,8.390-.17,1.320-.93,3.970-.28,5.150,8.340,15.190,13.810,31.840,16.170,49Z"/>
+  <path d="M142.69,53.53c4.400.9,8.530,2.480,12.340,4.880.83.52,3.440-9.770,3.610-10.570.53-2.560,1.030-5.140,1.250-7.750.06-.73.49-2.910-.25-3.370-3.810-2.390-7.930-3.980-12.340-4.880-1.960-.4-6.520,21.310-4.610,21.700Z"/>
+  <path d="M182.25,33.18c4.400.9,8.530,2.480,12.340,4.880.83.52,3.440-9.770,3.610-10.570.53-2.560,1.030-5.140,1.250-7.750.06-.73.49-2.910-.25-3.370-3.810-2.390-7.930-3.980-12.340-4.880-1.960-.4-6.520,21.310-4.610,21.700Z"/>
+  <path d="M203.67,113.63c-8.280,10.630-23.360,7.770-34.660,5.160-.92-.03-1.780,4.980-2.320,6.530-3.980,10.850-12.680,19.840-23.190,24.590-1.770,2.380-3.350,10.190-2.820,13.030,16.040-6.370,27.270-14.060,31.710-31.450,13.070,4.370,29.470,3.780,31.270-13.100.09-.63,1.090-5.480.02-4.760Z"/>
+ </g></symbol>
+ <symbol id="gw" viewBox="0 170 238 36"><g id="gwp">
+  <path d="M57.75,192.97h4.19v5.68c-.48.24-1.61.4-3.02.4-5.03,0-8.53-3.3-8.53-8.9,0-5.88,3.86-8.78,8.98-8.78,2.98,0,4.83.52,6.32,1.17l1.29-4.91c-1.33-.64-4.03-1.33-7.53-1.33-8.9,0-15.46,5.15-15.5,14.17-.04,3.99,1.33,7.53,3.820,9.860,2.5,2.420,6.080,3.660,11.030,3.660,3.580,0,7.170-.89,9.060-1.530v-14.290h-10.100v4.790Z"/>
+  <path d="M84.36,183.59c-1.13,0-2.29.28-3.18.76-.97.52-1.77,1.17-2.42,2.01h-.08v-11.23h-6.12v28.58h6.12v-11.67c0-.44.04-.97.2-1.37.44-1.09,1.45-2.13,3.06-2.13,2.29,0,3.18,1.77,3.18,4.35v10.83h6.12v-11.51c0-5.92-2.98-8.61-6.88-8.61Z"/>
+  <path d="M112.57,192.08c0-4.63-2.09-8.49-8.65-8.49-3.58,0-6.28.97-7.65,1.73l1.13,3.94c1.29-.81,3.42-1.49,5.43-1.49,3.02,0,3.58,1.49,3.58,2.54v.28c-6.96-.04-11.55,2.42-11.55,7.53,0,3.14,2.38,6.04,6.36,6.04,2.33,0,4.35-.85,5.64-2.42h.12l.36,1.97h5.51c-.2-1.09-.28-2.9-.28-4.79v-6.84ZM106.62,196.55c0,.36-.04.72-.12,1.05-.4,1.25-1.65,2.25-3.18,2.25-1.37,0-2.42-.76-2.42-2.33,0-2.37,2.5-3.14,5.72-3.1v2.13Z"/>
+  <path d="M123.48,198.77c1.13-1.09,2.13-2.33,3.22-3.62l5.92-7.45v-3.66h-16.1v4.83h8.66v.08c-1.13,1.21-2.01,2.17-3.14,3.5l-6.2,7.77v3.5h17.11v-4.87h-9.46v-.08Z"/>
+  <path d="M152.71,192.08c0-4.63-2.09-8.49-8.65-8.49-3.58,0-6.28.97-7.65,1.73l1.13,3.94c1.29-.81,3.42-1.49,5.43-1.49,3.02,0,3.58,1.49,3.58,2.54v.28c-6.96-.04-11.55,2.42-11.55,7.53,0,3.14,2.38,6.04,6.36,6.04,2.33,0,4.35-.85,5.64-2.42h.12l.36,1.97h5.52c-.2-1.09-.28-2.9-.28-4.79v-6.84ZM146.75,196.55c0,.36-.04.72-.12,1.05-.4,1.25-1.65,2.25-3.18,2.25-1.37,0-2.42-.76-2.42-2.33,0-2.37,2.5-3.14,5.72-3.1v2.13Z"/>
+  <path d="M177.06,191.84c-.44,2.25-.85,4.47-1.13,6.72h-.08c-.4-2.25-.93-4.47-1.45-6.68l-1.97-7.85h-4.83l-2.09,8.09c-.48,1.93-1.05,4.19-1.45,6.44h-.08c-.32-2.25-.72-4.430-1.130-6.480l-1.570-8.050h-6.240l5.720,19.680h5.760l1.970-6.920c.52-1.850.93-3.660,1.290-6.120h.08c.4,2.420.76,4.190,1.250,6.120l1.850,6.920h5.760l6.040-19.680h-6l-1.690,7.810Z"/>
+  <path d="M190.67,175.46c-1.97,0-3.26,1.33-3.22,3.1-.04,1.69,1.25,3.06,3.18,3.06s3.3-1.37,3.3-3.06c-.04-1.77-1.29-3.1-3.26-3.1Z"/>
+  <rect x="187.61" y="184.03" width="6.12" height="19.68"/><rect x="4.54" y="188.11" width="21.82" height="4.85"/><rect x="211.51" y="188.11" width="21.82" height="4.85"/>
+ </g></symbol>
+ <symbol id="gz" viewBox="0 0 237.87 204.16"><use href="#gmp"/><use href="#gwp"/></symbol>
+ <pattern id="kf" width="16" height="16" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="16" height="16" fill="none"/><path d="M0 8H16M8 0V16" stroke="currentColor" stroke-width="1.4"/><circle cx="8" cy="8" r="2.2" fill="currentColor"/></pattern>
+</svg>
+
+<nav class="nav" aria-label="القائمة">
+ <svg viewBox="0 0 238 166" aria-hidden="true"><use href="#gm" fill="currentColor"/></svg>
+ <a href="#ad">الإعلان</a><a href="#story">الحكاية</a><a href="#gallery">الصور</a><a href="#faq">أسئلة</a>
+ <a class="btn solid" href="#buy">اشتري غزاوي · 13$</a>
+</nav>
+
+<header class="hero" id="hero">
+ <div class="space" id="space" aria-hidden="true"></div>
+ <div class="veil"></div>
+ <div class="center">
+  <svg class="logo" viewBox="0 0 237.87 204.16" role="img" aria-label="شعار غزاوي"><use href="#gz" fill="currentColor"/></svg>
+  <h1>من شعار وألوان، لكاروسيل كامل.</h1>
+  <p>هوية خلّصتها ومركونة في فولدر؟ «غزاوي» Skill لـ Claude بتحوّلها لكاروسيل كامل جاهز لإنستجرام وإكس، واسمك على كل صورة.</p>
+  <div class="acts"><a class="btn solid" href="#buy">اشتري غزاوي</a><a class="btn ghost" href="#ad">شوف الإعلان</a></div>
+ </div>
+ <span class="cue">انزل لتحت</span>
+</header>
+
+<section class="band ad" id="ad">
+ <div class="sh"><h2>وش فايدة شعار ما شافه أحد؟</h2><p>40 ثانية تشرحلك غزّاوي.</p></div>
+ <video src="img/ad.mp4" poster="img/ad_poster.jpg" controls playsinline preload="none"></video>
+</section>
+
+<section class="story" id="story" aria-label="الحكاية">
+ <div class="stage">
+  <div class="cap" aria-live="polite">
+   <div class="on"><span class="step">1 من 5</span><h2>بتبدأ بالشعار.</h2><p>ملف SVG أو PNG. الـ Skill بتستخدمه زي ما هو، ومش بتعيد رسمه.</p></div>
+   <div><span class="step">2 من 5</span><h2>وبعدين الألوان.</h2><p>قيم HEX بس، وRGB وCMYK بيتحسبوا بالكود.</p></div>
+   <div><span class="step">3 من 5</span><h2>وسطر عن المشروع.</h2><p>منه بتعرف المجال والسوق، وتختار الموكابات المناسبة.</p></div>
+   <div><span class="step">4 من 5</span><h2>Claude يرتّب الفوضى.</h2><p>بحث إلهام، واتجاه فني، وإطار ثابت، ومراجعة لكل صورة.</p></div>
+   <div><span class="step">5 من 5</span><h2>18 صورة، قصة واحدة.</h2><p>من المود للشعار للألوان للتطبيقات للختام.</p></div>
+  </div>
+  <svg class="drawlogo" id="draw" viewBox="0 0 237.87 204.16" aria-hidden="true"></svg>
+  <div class="swatch" id="sw" aria-hidden="true"></div>
+  <div class="brief" id="brief" aria-hidden="true"></div>
+  <div class="deck" id="deck" aria-hidden="true"></div>
+  <div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+ </div>
+</section>
+
+<section class="band" id="gallery" style="padding-inline:0">
+ <div class="sh wrap" style="padding:0 18px"><h2>الكاروسيل كامل</h2><p>هوية «غزاوي»: أكل شعبي فلسطيني بطابع سعودي. اسحب وشوف الصور اللي طلّعتها الـ Skill.</p></div>
+ <div class="gal" id="gal" tabindex="0" aria-label="صور الكاروسيل"></div>
+ <div class="gnav"><button id="gp" aria-label="السابق">→</button><button id="gn" aria-label="التالي">←</button></div>
+ <p class="small">كل الصور دي طلعت من الـ Skill: الإطار والألوان والموكابات.</p>
+</section>
+
+<section class="band why">
+ <div class="wrap">
+  <div class="sh"><h2>ليه بتطلع احترافية</h2></div>
+  <div class="rows">
+   <div class="row"><h3>إطار ثابت باسمك</h3><p>الهيدر والفوتر في نفس المكان بالبكسل في كل صورة، فبروفايلك يبان متناسق.</p></div>
+   <div class="row"><h3>موكابات جديدة كل مرة</h3><p>بحث في بنترست وحسابات العرض قبل كل مشروع، ونص التطبيقات على الأقل موكابات ما اتعملتش قبل كده.</p></div>
+   <div class="row"><h3>شعارك زي ما هو</h3><p>الشعار بيتركّب على المشاهد بالكود، مش بيترسم من جديد بالذكاء الاصطناعي.</p></div>
+   <div class="row"><h3>أرقام ألوان مظبوطة</h3><p>RGB وCMYK بيتحسبوا من الـ HEX بالكود، مش بيتكتبوا من الذاكرة.</p></div>
+   <div class="row"><h3>مراجعة قبل التسليم</h3><p>الإملا، والتباين، ومكان الإطار، ومفيش كلام وهمي ولا براندات تانية.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="buy">
+ <div class="wrap">
+  <div class="sh"><h2>باقة غزاوي</h2></div>
+  <div class="offer">
+   <div class="box"><h3 style="font-size:26px;font-weight:300">في الباقة</h3>
+    <ul><li>ملف Skill غزاوي جاهز للرفع على Claude</li><li>دليل تثبيت PDF بالعربي والإنجليزي</li><li>نموذج كاروسيل كامل كمثال</li><li>التحديثات الجاية مجانًا</li></ul></div>
+   <div class="box price"><span style="color:var(--mute)">سعر الإطلاق</span><span class="n" style="direction:ltr;text-align:right">$13</span><span style="color:var(--mute);margin-top:-6px">أو 500 جنيه للدفع من مصر</span>
+    <div style="display:grid;gap:10px"><a class="btn solid" href="https://abozaidy.gumroad.com/l/ghazawi" target="_blank" rel="noopener" id="buy-intl">اشتري بالفيزا · 13$</a><a class="btn ghost" href="#" id="buy-eg">ادفع 500 جنيه · إنستاباي أو فودافون كاش</a></div>
+    <small>محتاج حساب Claude مع تفعيل تنفيذ الكود. ChatGPT اختياري.</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="faq">
+ <div class="sh"><h2>أسئلة قبل ما تشتري</h2></div>
+ <div class="faq">
+  <details><summary>لازم يكون عندي ChatGPT؟</summary><p>لأ. تقدر ترفع موكاباتك بنفسك، أو تخلي Claude يبني مشاهد بالكود. ChatGPT بيدّيك موكابات واقعية أكتر.</p></details>
+  <details><summary>محتاج أنهي خطة في Claude؟</summary><p>رفع الـ Skill متاح في Free وPro وMax وTeam، بس كاروسيل 20 صورة شغل تقيل، فالخطة المدفوعة أريح.</p></details>
+  <details><summary>هينفع لأي مجال؟</summary><p>أيوه. الـ Skill بتعرف نوع البراند من النبذة، وتختار التطبيقات المناسبة ليه.</p></details>
+  <details><summary>هيظهر اسمي في الإطار؟</summary><p>أيوه. أول مرة بتسألك عن الهاندل والسنة، وكل الصور بتطلع باسمك.</p></details>
+  <details><summary>لو حاجة ماشتغلتش؟</summary><p>ابعتلي وهساعدك لحد ما الكاروسيل يطلع.</p></details>
+ </div>
+</section>
+
+<section class="band end">
+ <svg class="logo" viewBox="0 0 238 166" aria-hidden="true"><use href="#gm" fill="currentColor"/></svg>
+ <h2>هويتك تستاهل عرض بنفس المستوى.</h2>
+ <p style="color:var(--mute);margin:16px 0 30px">غزاوي بـ 13$، أو 500 جنيه من مصر، وتستخدمها لكل مشاريعك الجاية.</p>
+ <a class="btn solid" href="#buy">اشتري غزاوي</a>
+</section>
+
+<footer><span>@yousefeabouzaid</span><span>غزاوي · Skill لـ Claude من @yousefeabouzaid</span></footer>
+
+<script>
+{
+const B={dred:'#630E13',red:'#BB2328',green:'#5B6435',beige:'#EAE2CC',bone:'#F6F2E8',ink:'#1E1A17'};
+const pal=[['Deep Red',B.dred],['Fire Red',B.red],['Olive Green',B.green],['Bread Beige',B.beige]];
+const rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+const cmyk=h=>{const[r,g,b]=rgb(h).map(v=>v/255),k=1-Math.max(r,g,b);return[r,g,b].map(v=>Math.round((1-v-k)/(1-k)*100)).concat(Math.round(k*100))};
+const lum=h=>rgb(h).reduce((a,b)=>a+b)>500;
+const slides=[['01_cover','الغلاف'],['04_tagline','التاجلاين'],['05_clearspace','المساحة الآمنة'],['06_construction','بناء الرمز'],['07_colors','الألوان'],['08_type','الخطوط'],['09_wrap','ساندوتش الفلافل'],['10_mug','الكوباية'],['11_bag','الشنطة الورق'],['12_stamp','ختم على الخبز'],['13_kiosk','الكشك'],['14_sign','لافتة الطريق'],['15_cap','الكاب'],['16_rider','التوصيل'],['17_macro','بوستر Macro'],['18_pattern','النقشة'],['19_instagram','بروفايل إنستجرام'],['20_closing','الختام']];
+const card=(s,lazy)=>`<div class="ms"><img src="img/${s[0]}.jpg" alt="${s[1]}" ${lazy?'loading="lazy"':''} draggable="false"></div>`;
+
+/* hero: floating slides in depth */
+const space=document.getElementById('space');
+const spots=[[-38,-30,-200],[34,-34,-120],[-44,10,-60],[42,8,-260],[-30,36,-160],[28,38,-40],[-16,-40,-320],[14,-42,-380],[-48,-8,-420],[48,-14,-360],[-8,44,-300],[6,30,-520]];
+space.innerHTML=spots.map(([x,y,z],i)=>`<div class="fl" style="transform:translate(-50%,-50%) translate3d(${x}vw,${y}vh,${z}px) rotate(${(i%2?1:-1)*(3+i%4)}deg)"><div class="ms" style="--d:${6+i%5}s;--dx:${(i%3-1)*14}px;--dy:${(i%2?-1:1)*18}px;--dr:${(i%2?2:-2)}deg"><img src="img/${slides[(i*5)%18][0]}.jpg" alt=""></div></div>`).join('');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!reduce)document.getElementById('hero').addEventListener('pointermove',e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;space.style.transform=`rotateY(${x*10}deg) rotateX(${-y*8}deg)`});
+
+/* gallery */
+const gal=document.getElementById('gal');
+gal.innerHTML=slides.map((s,i)=>`<figure>${card(s,1)}<figcaption><span>${s[1]}</span><span>${String(i+1).padStart(2,'0')}</span></figcaption></figure>`).join('');
+const gs=d=>{const f=gal.querySelector('figure');gal.scrollBy({left:d*(f.offsetWidth+16),behavior:'smooth'})};
+document.getElementById('gn').onclick=()=>gs(-1);document.getElementById('gp').onclick=()=>gs(1);
+gal.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();gs(-1)}if(e.key==='ArrowRight'){e.preventDefault();gs(1)}});
+
+/* story */
+const $=id=>document.getElementById(id);
+const draw=$('draw');
+draw.innerHTML=document.getElementById('gmp').innerHTML+document.getElementById('gwp').innerHTML;
+const dp=[...draw.querySelectorAll('path,rect')];
+dp.forEach(p=>{const L=p.getTotalLength?p.getTotalLength():100;p.dataset.l=L;p.style.strokeDasharray=L;p.style.strokeDashoffset=L});
+const sw=$('sw');
+sw.innerHTML=pal.map(([n,h])=>`<div style="background:${h};color:${lum(h)?B.ink:'#fff'}"><b>${n}</b>${h}<br>RGB ${rgb(h).join(' ')}<br>CMYK ${cmyk(h).join(' ')}</div>`).join('');
+const sws=[...sw.children];
+const brief=$('brief'),txt='غزاوي — هوية للأكل الشعبي الفلسطيني، بطابع سعودي.';
+const deck=$('deck');deck.innerHTML=slides.map(s=>card(s)).join('');const cards=[...deck.children];
+const caps=[...document.querySelectorAll('.cap>div')],dots=[...document.querySelectorAll('.dots i')];
+const story=$('story');
+const cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),seg=(p,a,b)=>cl((p-a)/(b-a)),ease=t=>t<.5?4*t*t*t:1-(-2*t+2)**3/2;
+const rnd=i=>{const s=Math.sin(i*99.13)*43758.5;return s-Math.floor(s)};
+let layout=[];
+function lay(){
+ const W=innerWidth,H=innerHeight,mob=W<760,cols=mob?3:6,rows=Math.ceil(cards.length/cols);
+ const cw=Math.min((W*.86-(cols-1)*12)/cols,(H*.6-(rows-1)*12)/rows*.75,150),ch=cw/.75;
+ cards.forEach(c=>{c.style.width=cw+'px';c.style.marginLeft=-cw/2+'px';c.style.marginTop=-ch/2+'px'});
+ layout=cards.map((c,i)=>{const col=i%cols,row=Math.floor(i/cols);
+  return{gx:((cols-1)/2-col)*(cw+12),gy:(row-(rows-1)/2)*(ch+12)+H*.1,
+   cx:(rnd(i)-.5)*W*1.1,cy:(rnd(i+7)-.5)*H*1.1,cz:-200-rnd(i+3)*900,cr:(rnd(i+11)-.5)*50}});
+}
+lay();addEventListener('resize',()=>{lay();tick()});
+let cur=-1;
+function render(p){
+ const c=p<.2?0:p<.38?1:p<.52?2:p<.8?3:4;
+ if(c!==cur){cur=c;caps.forEach((d,i)=>d.classList.toggle('on',i===c));dots.forEach((d,i)=>d.classList.toggle('on',i<=c))}
+ const lp=seg(p,.02,.17);
+ dp.forEach((el,i)=>{const t=ease(seg(lp,i/dp.length*.5,i/dp.length*.5+.5));el.style.strokeDashoffset=el.dataset.l*(1-t);el.style.fillOpacity=seg(lp,.7,1)});
+ const lo=1-seg(p,.2,.25);draw.style.opacity=lo;draw.style.transform=`translate(-50%,-50%) scale(${1-seg(p,.2,.25)*.3})`;
+ const cp=seg(p,.22,.36);
+ sw.style.opacity=1-seg(p,.37,.41);
+ sws.forEach((s,i)=>{const t=ease(seg(cp,i*.12,i*.12+.6));s.style.transform=`scaleY(${t})`;s.style.opacity=t});
+ const bp=seg(p,.4,.5),n=Math.round(txt.length*bp);
+ brief.style.opacity=bp>0?1-seg(p,.52,.56):0;
+ brief.innerHTML=txt.slice(0,n)+'<span class="car"></span>';
+ const dk=seg(p,.53,.6),gp=ease(seg(p,.6,.78)),out=seg(p,.95,1);
+ deck.style.opacity=dk*(1-out*.4);
+ cards.forEach((c,i)=>{const L=layout[i],t=ease(cl(gp*1.25-rnd(i+5)*.25));
+  const x=L.cx+(L.gx-L.cx)*t,y=L.cy+(L.gy-L.cy)*t,z=L.cz*(1-t),r=L.cr*(1-t);
+  c.style.transform=`translate3d(${x}px,${y}px,${z}px) rotate(${r}deg)`;
+  c.style.filter=t<1?`brightness(${.5+.5*t})`:'none'});
+}
+function tick(){const r=story.getBoundingClientRect(),tot=story.offsetHeight-innerHeight;render(cl(-r.top/tot))}
+if(reduce){render(.9)}else{let raf=0;addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;tick()})},{passive:true});tick()}
+}
+</script>
+</body>
+</html>
